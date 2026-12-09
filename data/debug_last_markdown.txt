@@ -6,6 +6,6 @@ photo: Smiling man with glasses working on a laptop in an office
 
 logo: Grupo Bancolombia Capital
 
-FIDUCARIA BANCOLOMBIA S.A. Sociedad Fiduciaria. Las obligaciones asumidas por las entidades fiduciarias con ocasión de la celebración de contratos tienen carácter de obligaciones de medio y no de resultado. Circular básica jurídica No.007 de 1996 de la Superintendencia Bancaria de Colombia. | <u>**VIGILADO**</u> | SUPERINTENDENCIA FINANCIERA DE COLOMBIA | VALORES BANCOLOMBIA S.A. Comisionista de Bancos
+FIDUCIARIA BANCOLOMBIA S.A. Sociedad Fiduciaria. Las obligaciones asumidas por las entidades fiduciarias con ocasión de la celebración de contratos fiduciarios tienen carácter de obligaciones de medio y no de resultado. Circular básica jurídica No.007 de 1996 de la Superintendencia Bancaria de Colombia. | <u>**VIGILADO**</u> | SUPERINTENDENCIA FINANCIERA DE COLOMBIA | VALORES BANCOLOMBIA S.A. Comisionista de Bancos
 
-PRUEBA
+PRUEB
