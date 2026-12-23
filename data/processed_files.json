@@ -821,5 +821,9 @@
     "20261218": {
         "downloaded_at": "2026-12-19_06-01-42",
         "path": "data/raw_pdf/2026/12/rentabilidades_fic_20261218_downloaded_2026-12-19_06-01-42.pdf"
+    },
+    "20261222": {
+        "downloaded_at": "2026-12-23_07-01-19",
+        "path": "data/raw_pdf/2026/12/rentabilidades_fic_20261222_downloaded_2026-12-23_07-01-19.pdf"
     }
 }
